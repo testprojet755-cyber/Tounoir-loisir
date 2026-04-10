@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<!-- Déclaration du type de document : HTML5 -->
+
+<html lang="fr">
+<!-- Langue du document définie en français -->
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Encodage des caractères en UTF-8 pour supporter les accents -->
+
+    <title>Tournoi Loisirs</title>
+    <!-- Titre affiché dans l'onglet du navigateur -->
+
+    <link rel="stylesheet" href="body.css">
+    <!-- Lien vers la feuille de style CSS externe -->
+</head>
+
+<body>
+
+<header>
+    <h1>Tournoi de loisir</h1>
+</header>
+
+<main>
+
+    <!-- ================= SECTION PARTICIPANTS ================= -->
+    <section id="participants-section">
+        <h3>Liste des participants</h3>
+
+        <div class="participants-form">
+            <input type="text" id="participant-name" placeholder="Nom / Pseudo">
+
+            <button id="add-participant">Ajouter</button>
+            <button id="auto-add">Ajouter une liste</button>
+            <button id="generate-players">Générer des pseudos</button>
+            <button id="reset-tournament">Reset Tournoi</button>
+        </div>
+
+        <ul id="participants-list"></ul>
+    </section>
+
+    <!-- ================= SECTION DUELS ================= -->
+    <section id="duels-section">
+        <h3>Tableau des duels</h3>
+
+        <label>Nombre de joueurs 1 :</label>
+        <input type="number" id="team1-size" min="1" value="1">
+
+        <label>Nombre de joueurs 2 :</label>
+        <input type="number" id="team2-size" min="1" value="1">
+
+        <button id="generate-duels">Générer le duel</button>
+
+        <table id="duels-table">
+            <thead>
+                <tr>
+                    <th>Équipe 1</th>
+                    <th>Score</th>
+
+                    <!-- GROS ESPACE + VS -->
+                    <th class="vs-space">VS</th>
+
+                    <th>Équipe 2</th>
+                    <th>Score</th>
+
+                    <!-- ESPACE AVANT SUPPRIMER -->
+                    <th class="space-col"></th>
+
+                </tr>
+            </thead>
+
+            <tbody></tbody>
+        </table>
+
+        <button id="save-results">Enregistrer les résultats</button>
+    </section>
+
+    <!-- ================= SECTION CLASSEMENT ================= -->
+    <section id="classement-section">
+        <h3>Classement des équipes</h3>
+
+        <button id="compute-ranking">Calculer le classement</button>
+
+        <table id="ranking-table">
+            <thead>
+                <tr>
+                    <th>Équipe</th>
+                    <th>Joueurs</th>
+                    <th>Points</th>
+                </tr>
+            </thead>
+
+            <tbody id="ranking-body"></tbody>
+        </table>
+    </section>
+
+    <!-- ================= SECTION EXPORT TXT ================= -->
+    <section id="export-section">
+        <h3>Export fichier .txt</h3>
+
+        <button id="generate-txt">Générer le contenu TXT</button>
+        <button id="edit-txt">Modifier le texte TXT</button>
+
+        <pre id="txt-preview"></pre>
+
+        <button id="download-txt">Télécharger le fichier TXT</button>
+    </section>
+
+</main>
+
+<footer>
+    <p>Tournoi de loisir</p>
+</footer>
+
+<script src="javascript.js"></script>
+
+</body>
+</html>

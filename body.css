@@ -1,0 +1,171 @@
+/* ===========================
+   STYLE GLOBAL
+=========================== */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f5f5f5;
+}
+
+header {
+    background-color: #1e88e5;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+main {
+    max-width: 1100px;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h3 {
+    border-bottom: 2px solid #1e88e5;
+    padding-bottom: 5px;
+}
+
+
+/* ===========================
+   PARTICIPANTS
+=========================== */
+
+.participants-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.participants-form input {
+    flex: 1;
+    padding: 5px;
+}
+
+#participants-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+#participants-list li {
+    padding: 3px 0;
+}
+
+
+/* ===========================
+   BOUTONS
+=========================== */
+
+button {
+    padding: 6px 12px;
+    border: none;
+    background-color: #1e88e5;
+    color: white;
+    cursor: pointer;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #1565c0;
+}
+
+
+/* ===========================
+   INPUTS
+=========================== */
+
+#duels-section label {
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+#duels-section input[type="number"] {
+    width: 60px;
+    padding: 5px;
+    margin-right: 15px;
+}
+
+
+/* ===========================
+   TABLEAU
+=========================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    display: block;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+th {
+    background-color: #e3f2fd;
+}
+
+
+/* ===========================
+   ESPACES VISUELS IMPORTANTS
+=========================== */
+
+/* Colonne VS (gros espace central) */
+.vs-space {
+    width: 120px;
+    font-size: 20px;
+    font-weight: bold;
+    background: transparent;
+    border: none;
+}
+
+/* Espace avant bouton supprimer */
+.space-col {
+    width: 40px;
+    border: none;
+    background: transparent;
+}
+
+/* Applique aussi aux cellules du body */
+td.vs-space {
+    border: none;
+}
+
+td.space-col {
+    border: none;
+}
+
+
+/* ===========================
+   EXPORT TXT
+=========================== */
+
+pre {
+    background: #eee;
+    padding: 10px;
+    max-height: 200px;
+    overflow: auto;
+    border: 1px solid #ccc;
+}
+
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer {
+    text-align: center;
+    padding: 10px;
+    font-size: 0.9em;
+    color: #555;
+}
